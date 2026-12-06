@@ -20,22 +20,13 @@
 
 This folder is intended to document the physical Aero Drop prototype through photographs of the drone, assembly process, and hardware setup.
 
-> 📌 **Gallery status:** Prototype images will be added after existing README references have been identified and prepared for updating.
+> 📌 **Gallery:** the prototype photographs are in this folder (`prototype-1.jpeg` to `prototype-4.jpeg`, `3d-box.jpeg`).
 
 ## 🖼️ What You'll Find Here
 
 | 🚁 Prototype | 🔧 Assembly | 🔌 Hardware | 🌍 Field Setup |
 |---|---|---|---|
 | Drone prototype photographs | Assembly and integration photos | Component and wiring references | Outdoor setup and demonstrations |
-
-## 📁 Planned Folder Structure
-
-```text
-media/
-└── images/
-    └── prototype/
-        └── README.md
-```
 
 ## 🧭 Gallery Roadmap
 

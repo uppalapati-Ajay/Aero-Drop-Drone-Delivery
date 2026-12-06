@@ -19,11 +19,11 @@
 
 ## 🎯 About This Gallery
 
-Welcome to the **Aero Drop Media Gallery** — the planned home for visual documentation of our academic drone-delivery project.
+Welcome to the **Aero Drop Media Gallery** — the home of the visual documentation of our academic drone-delivery project.
 
 This page will help visitors explore the prototype, hardware components, system architecture, obstacle-avoidance workflow, and project demonstrations.
 
-> 📌 **Current status:** This file documents the planned media organization. Existing media files remain in the repository root until their references can be safely updated.
+> 📌 **Layout:** photographs, diagrams and flight-test videos now live in the folders below. The README and the live website point to these paths.
 
 ---
 
@@ -35,13 +35,13 @@ This page will help visitors explore the prototype, hardware components, system 
       <h3>🚁 Prototype Gallery</h3>
       Photographs of the assembled drone, prototype development, and physical setup.
       <br><br>
-      <b>Planned folder:</b> <code>images/prototype/</code>
+      <b>Folder:</b> <code>images/prototype/</code>
     </td>
     <td align="center" width="50%">
       <h3>🔌 Hardware Components</h3>
       Visual references for the flight controller, GPS, sensors, motors, ESCs, battery, and payload mechanism.
       <br><br>
-      <b>Planned folder:</b> <code>images/components/</code>
+      <b>Folder:</b> <code>images/components/</code>
     </td>
   </tr>
   <tr>
@@ -49,13 +49,13 @@ This page will help visitors explore the prototype, hardware components, system 
       <h3>🏗️ System Architecture</h3>
       Diagrams illustrating the main system blocks and their relationships.
       <br><br>
-      <b>Planned folder:</b> <code>diagrams/architecture/</code>
+      <b>Folder:</b> <code>diagrams/</code>
     </td>
     <td align="center" width="50%">
       <h3>🛡️ Obstacle Avoidance</h3>
       Workflow diagrams and visual documentation for the obstacle-sensing concept.
       <br><br>
-      <b>Planned folder:</b> <code>diagrams/obstacle-avoidance/</code>
+      <b>Folder:</b> <code>diagrams/</code>
     </td>
   </tr>
 </table>
@@ -73,29 +73,19 @@ Video links will remain in their current location until a separate video-hosting
 
 ---
 
-## 📁 Planned Directory Structure
+## 📁 Directory Structure
 
 ```text
 media/
 ├── README.md
 ├── images/
-│   ├── prototype/
-│   └── components/
-└── diagrams/
-    ├── architecture/
-    └── obstacle-avoidance/
+│   ├── prototype/      prototype and assembly photographs
+│   ├── components/     hardware and component photographs
+│   ├── field-tests/    outdoor testing and demonstration photographs
+│   └── obstacle-avoidance.jpeg
+├── diagrams/           system architecture and obstacle-avoidance workflow
+└── videos/             flight-test recordings
 ```
-
-### 📌 Directory Guide
-
-| Directory | Purpose |
-|---|---|
-| `images/prototype/` | Prototype and assembly photographs |
-| `images/components/` | Hardware and component photographs |
-| `diagrams/architecture/` | System architecture diagrams |
-| `diagrams/obstacle-avoidance/` | Obstacle-avoidance workflow diagrams |
-
-*These directories are planned; create them when the corresponding files are ready to be moved.*
 
 ---
 

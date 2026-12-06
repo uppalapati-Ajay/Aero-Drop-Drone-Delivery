@@ -142,7 +142,7 @@ Future test reports should record the following details whenever applicable:
 
 | Resource | Description |
 |---|---|
-| [🏠 Main README](../README.md) | Project overview, gallery, and demonstrations |
+| [🏠 Main README](README.md) | Project overview, gallery, and demonstrations |
 | [🏗️ System Architecture](SYSTEM_ARCHITECTURE.md) | Architecture documentation |
 | [🛡️ Obstacle Avoidance](OBSTACLE_AVOIDANCE.md) | Obstacle-avoidance documentation |
 | [📁 Documentation Folder](docs/README.md) | Documentation overview |
